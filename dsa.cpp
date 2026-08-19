@@ -128,6 +128,7 @@ void program6(){
             cout << endl;
         }
     }
+    // Pattern printing (1,2,3,4,5,6,7,8,9)
  void program11() {
     int n;
     int m,num=1;
