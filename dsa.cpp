@@ -1,0 +1,155 @@
+#include <iostream>
+using namespace std;
+
+// First Program
+void program1() {
+    cout << "Hello \nPratyush"<<endl;
+    int age = 36;
+    cout << "My age is: " << age << endl;
+}
+
+// Implicit type conversion
+   void program2() {
+    float pi = 3.14f;
+    double value = pi;
+    cout<< "Value of pi: " << value << endl;
+}
+
+
+// Explicit type conversion
+void program3() {   
+    double num = 3.14;
+    int newnum= (int)num;
+    cout<< "Value of num: " << newnum << endl;
+
+}
+
+//Input and Output
+void program4() {
+    int age;
+    cout << "Enter your age: ";
+    cin >> age;
+    cout << "Your age is: " << age << endl;
+}
+
+// if-else statement
+void program5() {
+    char ch;
+    cout << "Enter a character: ";
+    cin >> ch;
+    if (ch >= 'A' && ch <= 'Z') {
+        cout << "You entered an uppercase letter: " << ch << endl;
+    } else if (ch >= 'a' && ch <= 'z') {
+        cout << "You entered a lowercase letter: " << ch << endl;
+    } else {
+        cout << "You entered a non-alphabetic character: " << ch << endl;
+    }
+}
+
+//While Loop
+
+void program6(){
+
+    int i=1,n;
+    cout << "Enter a number: ";
+    cin >> n;
+    while(i<=n){
+        cout <<"Number: " << i << endl;
+        i++;
+    }
+}
+
+//for loop
+ void program7(){
+
+    int n,sum=0;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i=1;i<=n;i++)
+    {
+        sum += i;
+    }
+    cout << "Sum of numbers from 1 to n" << n << " is: " << sum << endl;
+ }
+
+ // Prime number check
+ void program8() {
+
+    bool isPrime = true;
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i=2;i<n;i++)
+    {
+        if(n%i==0)
+        {
+            isPrime = false;
+            break;
+        }
+    }
+    if(!isPrime)
+        {
+        cout << n << " is not a prime number" << endl;
+        }
+    else
+        {
+        cout << n << " is a prime number" << endl;
+        }
+ }
+
+// Pattern printing (*)
+ void program9() {
+    int n,m;
+    cout << "Enter a number: ";
+    cin >> n;
+    cout << "Enter another number: ";
+    cin >> m;
+    for(int i = 1; i <= n; i++) {
+            for(int j = 1; j<=m; j++) {
+                cout << "*";
+            }
+            cout << endl;
+        }
+    }
+    // Pattern printing (a,b,c)
+ void program10() {
+    int n;
+    char m;
+    cout << "Enter a number: ";
+    cin >> n;
+    cout << "Enter character: ";
+    cin >> m;
+    for(int i = 1; i <= n; i++) {
+            for(char j = 'a'; j<=m; j++) {
+                
+                    cout << j<<" ";
+                
+            }
+            cout << endl;
+        }
+    }
+ void program11() {
+    int n;
+    int m,num=1;
+    cout << "Enter a number: ";
+    cin >> n;
+    cout << "Enter another number: ";
+    cin >> m;
+    for(int i = 1; i <= n; i++) {
+            for(int j = 1; j<=m; j++) {
+                
+                    cout << num<<" ";
+                    num++;
+                
+            }
+            cout << endl;
+        }
+    }
+ 
+
+
+int main() {
+    program11();
+    return 0;
+}
+
