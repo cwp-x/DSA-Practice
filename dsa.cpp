@@ -179,8 +179,23 @@ void program6(){
         }
     }
 
+    // pattern printing (triangle numbers: 1,22,333,4444)
+    void program14() {
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i = 1; i <= n; i++) {
+            for(int j = 1; j<=i; j++) {
+                
+                    cout << i <<" ";
+                
+            }
+            cout << endl;
+        }
+    }
 
- void program14() {
+// pattern printing (Reverse triangle numbers)
+ void program15() {
     int n;
     cout << "Enter a number: ";
     cin >> n;
@@ -193,11 +208,44 @@ void program6(){
             cout << endl;
         }
     }
+
+// floyd's triangle pattern(1,2,3,4,5,6,7,8,9,10)
+ void program16() {
+    int n,num=1;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i = 1; i <= n; i++) {
+            for(int j = 1; j<=i; j++) {
+                
+                    cout << num <<" ";
+                    num++;
+                
+            }
+            cout << endl;
+        }
+    }
  
+    //Inverted triangle pattern: Reverse Numbers (1111,222,3,4)
+     void program17() {
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i = 0; i < n; i++) {
+            for(int j = 0; j<i; j++) {
+                
+                    cout << " ";
+                
+            }
+            for(int k = 0; k < (n-i); k++) {
+                cout << i+1; 
+            }
+            cout << endl;
+        }
+    }
 
 
 int main() {
-    program14();
+    program17();
     return 0;
 }
 
