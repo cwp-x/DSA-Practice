@@ -163,9 +163,41 @@ void program6(){
             cout << endl;
         }
     }
+
+    //pattern printing(traingle *)
+ void program13() {
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i = 1; i <= n; i++) {
+            for(int j = 1; j<=i; j++) {
+                
+                    cout << "*" <<" ";
+                
+            }
+            cout << endl;
+        }
+    }
+
+
+ void program14() {
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i = 1; i <= n; i++) {
+            for(int j = i; j>=1; j--) {
+                
+                    cout << j <<" ";
+                
+            }
+            cout << endl;
+        }
+    }
  
+
+
 int main() {
-    program12();
+    program14();
     return 0;
 }
 
