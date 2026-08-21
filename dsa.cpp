@@ -146,11 +146,26 @@ void program6(){
             cout << endl;
         }
     }
+ // pattern printing (1,2,3,4)
+ void program12() {
+    int n;
+    int m;
+    cout << "Enter a number: ";
+    cin >> n;
+    cout << "Enter another number: ";
+    cin >> m;
+    for(int i = 1; i <= n; i++) {
+            for(int j = 1; j<=m; j++) {
+                
+                    cout << j<<" ";
+                
+            }
+            cout << endl;
+        }
+    }
  
-
-
 int main() {
-    program11();
+    program12();
     return 0;
 }
 
