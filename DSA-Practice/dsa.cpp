@@ -313,7 +313,7 @@ int min(int a, int b)
 
 int main()
 {
-    // cout << "The sum is: " << sum(5, 10) << endl;                    //sum
+     cout << "The sum is: " << sum(5, 10) << endl;                       //sum
     // cout << "The minimum is: " << min(5, 10) << endl;                //minimum
     return 0;
 }
